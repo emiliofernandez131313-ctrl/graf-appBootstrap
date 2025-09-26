@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- INTEGRACIÓN DE BOOTSTRAP -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador RGB</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Favicon (ícono de la pestaña) -->
+    <link rel="icon" href="assets/img/icono.png" type="image/jpg">
+
+    <style>
+        /* Centrar verticalmente la imagen y el texto en el encabezado */
+        .header-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px; /* espacio entre imagen y texto */
+        }
+        .header-title img {
+            width: 40px;
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Encabezado principal -->
+        <div class="row mt-4">
+            <div class="col-md-12 bg-primary text-white text-center py-3">
+                <div class="header-title">
+                    <h1 class="m-0"><b>Visualizador RGB</b></h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" style="background-color: #e3e3e3;">
+            <div class="col-md-12 py-2"></div>
+        </div>
+
+        <!-- Tarjetas de perfil -->
+        <div class="row justify-content-around" style="background-color: #e3e3e3;">
+            <div class="col-md-3 shadow-lg p-4 text-center" style="background-color: #f3f3f3; border-radius: 20px;">
+                <img src="assets/img/Travis.jpg" style="height: 150px; width: 150px; border-radius:75px;">
+                <br><br>
+                <label class="form-label">
+                    <b>Person One</b>
+                    <br><br>
+                    Esta es la persona numero uno, para revisar la tarjeta de informacion
+                </label>
+                <br><br>
+                <img src="assets/img/redes.jpg" style="height: 40px; width: 140px">
+            </div>
+            <div class="col-md-3 shadow-lg p-4 text-center" style="background-color: #f3f3f3; border-radius: 20px;">
+                <img src="assets/img/Nata.jpg" style="height: 150px; width: 150px; border-radius:75px;">
+                <br><br>
+                <label class="form-label">
+                    <b>Person Two</b>
+                    <br><br>
+                    Esta es la persona numero dos, para revisar la tarjeta de informacion
+                </label>
+                <br><br>
+                <img src="assets/img/redes.jpg" style="height: 40px; width: 140px">
+            </div>
+            <div class="col-md-3 shadow-lg p-4 text-center" style="background-color: #f3f3f3; border-radius: 20px;">
+                <img src="assets/img/Drake.jpg" style="height: 150px; width: 150px; border-radius:75px;">
+                <br><br>
+                <label class="form-label">
+                    <b>Person Three</b>
+                    <br><br>
+                    Esta es la persona numero tres, para revisar la tarjeta de informacion
+                </label>
+                <br><br>
+                <img src="assets/img/redes.jpg" style="height: 40px; width: 140px">
+            </div>
+        </div>
+
+        <div class="row" style="background-color: #e3e3e3;">
+            <div class="col-md-12 py-2"></div>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="row">
+            <div class="col-md-12 bg-secondary text-white text-center py-3">
+                <h2>HTML CSS BOOTSTRAP</h2>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
